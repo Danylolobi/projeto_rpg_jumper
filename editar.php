@@ -3,7 +3,7 @@
 // EDITAR.PHP - O ARSENAL DA GUILDA
 // ==========================================
 
-// TODO 1: Importe config.php, functions.php e conexao.php
+
 require_once 'config.php';
 require_once 'functions.php';
 require_once 'conexao.php';
