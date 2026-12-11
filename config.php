@@ -1,7 +1,5 @@
 <?php
-// ==========================================
-// CONFIG.PHP - CENTRAL DE CONFIGURAÇÕES
-// ==========================================
+
 
 // Define os nomes padrão dos arquivos que o sistema manipula
 
